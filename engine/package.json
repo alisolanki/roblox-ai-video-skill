@@ -1,0 +1,1 @@
+{ "name": "in-this-town-engine", "private": true, "type": "module", "dependencies": { "gsap": "3.12.5", "kokoro-js": "1.2.1", "three": "0.169.0" } }

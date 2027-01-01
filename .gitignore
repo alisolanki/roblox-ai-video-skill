@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+.work/
+engine/vendor/
+__pycache__/
+*.snaps.jpg
+.DS_Store
+# the original recording and the shot-for-shot rebuild stay on your own computer
+local/
+# finished videos
+*.mp4
+*.sheet.jpg

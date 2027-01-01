@@ -1,0 +1,16 @@
+{
+  "title": "Nobody beats Renn",
+  "style": "dusk",
+  "shots": [
+    { "beats": 2.5, "cam": "wide", "hit": 0.8, "say": "In this town,", "sfx": ["steps"],
+      "cast": [{ "who": "baker", "x": -2.6, "z": 9, "yaw": 20, "pose": "sip" }, { "who": "renn", "x": 2, "z": 7, "yaw": -12, "pose": "pockets" }] },
+    { "beats": 2.5, "cam": "low", "say": "nobody beats Renn.", "cast": [{ "who": "renn", "pose": "pockets" }] },
+    { "beats": 3, "cam": "close", "say": "I trained for a year.", "fx": ["glow"], "sfx": ["whoosh"], "cast": [{ "who": "sweeper", "pose": "guard", "face": "angry" }] },
+    { "beats": 2.5, "cam": "face", "say": "One punch.", "gap": 0.45, "sfx": ["riser"], "cast": [{ "who": "sweeper", "pose": "stand", "face": "angry" }] },
+    { "beats": 2.5, "cam": "group", "drop": true, "hit": 1.25, "fx": ["glow", "shock"], "on": "renn", "glowOn": "sweeper",
+      "cast": [{ "who": "sweeper", "x": -2.1, "z": 4.4, "yaw": 62, "pose": "punch", "face": "angry" }, { "who": "renn", "x": 1.5, "z": 4, "yaw": -14, "pose": "pockets" }] },
+    { "beats": 2, "cam": "face", "hit": 0.6, "say": "He blinked.", "cast": [{ "who": "renn", "face": "calm", "thenFace": "shut", "at": 0.45 }] },
+    { "beats": 3, "cam": "over", "hit": 1, "say": "Maybe next year.", "fx": ["moon", "dark"],
+      "cast": [{ "who": "sweeper", "x": -1.7, "z": 6.5, "yaw": 180, "pose": "sitdown" }, { "who": "renn", "x": 1.9, "z": 5, "yaw": 180, "pose": "pockets" }] }
+  ]
+}
