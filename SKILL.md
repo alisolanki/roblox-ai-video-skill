@@ -1,6 +1,9 @@
 ---
 name: in-this-town
 description: Makes "In this town..." Roblox-style story shorts (vertical 9:16) from one idea - script, 3D characters, camera, narrator, captions, heavy bass hits and music - rendered locally for free. Use when the user asks for an "in this town" video, a Roblox aura or story short, a Renn video, or wants to turn an idea into a blocky 3D story reel.
+license: MIT (characters excluded, see NOTICE.md)
+metadata:
+  author: Ali Solanki (https://alisolanki.com)
 ---
 
 # In this town
@@ -18,7 +21,7 @@ Needs Node 22+, Python 3.9+ and ffmpeg. Downloads three.js, GSAP, the narrator a
 ## Steps
 1. **Idea.** Get the idea and the style (`dusk`, `night`, `morning`, `storm`). If the user gave an idea but no style, use `dusk`. Do not ask more than one question.
 2. **Script.** Read `references/story.md`, then write 5 to 9 short lines. Show the script to the user in chat and go on unless they asked to approve it first.
-3. **Story file.** Write `<name>.json` in the user's folder, never inside the skill. Fields are in `references/story-file.md`; `examples/nobody-beats-renn.json` is a complete one.
+3. **Story file.** Write `<name>.json` in the user's folder, never inside the skill. Fields are in `references/story-file.md`; the files in `examples/` are complete ones.
 4. **Check.** `python3 "$SKILL_DIR/scripts/build.py" <name>.json --check`. It names every mistake and every line that does not fit its shot. Fix them.
 5. **Pictures.** Same command with `--snap`. Look at `<name>.snaps.jpg`. Fix a shot if a face is hidden, someone is cut off, a caption covers a face, or two people overlap.
 6. **Build.** Same command with no flag (about 1 minute per 8 seconds of video; run it in the background if it is long). Look at `<name>.sheet.jpg` and read the loudness line: about -14 LUFS, peak below 0 dB.

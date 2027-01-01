@@ -97,7 +97,7 @@ def main():
     if s.get('audio'): sp.run(['ffmpeg', '-v', 'error', '-y', '-t', str(s['dur']), '-i', str(story.parent / s['audio']), '-vn', '-af', f'afade=t=out:st={s["dur"] - .1}:d=.1', '-ar', '48000', str(final)], check=True, stdin=sp.DEVNULL)
     else:
         raw = work / 'raw.wav'; sound.make(s, [(x, y) for x, y, _ in vox], raw); g = -14 - loud(raw)[0]
-        sp.run(['ffmpeg', '-v', 'error', '-y', '-i', str(raw), '-af', f'volume={g:.2f}dB,alimiter=limit=0.84:attack=2:release=60:level=disabled', '-ar', '48000', str(final)], check=True, stdin=sp.DEVNULL)
+        sp.run(['ffmpeg', '-v', 'error', '-y', '-i', str(raw), '-af', f'volume={g:.2f}dB,alimiter=limit=0.76:attack=2:release=60:level=disabled', '-ar', '48000', str(final)], check=True, stdin=sp.DEVNULL)
     silent = work / 'silent.mp4'; anim.render(work / 'page', silent)
     sp.run(['ffmpeg', '-v', 'error', '-y', '-i', str(silent), '-i', str(final), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', str(out)], check=True, stdin=sp.DEVNULL)
     anim.sheet(out, out.with_suffix('.sheet.jpg'), min(8, len(s['shots']))); i, p = loud(out); d = anim.duration(out)

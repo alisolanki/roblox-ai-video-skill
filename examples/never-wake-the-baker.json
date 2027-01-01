@@ -1,0 +1,14 @@
+{
+  "title": "Never wake the baker",
+  "style": "night",
+  "accent": "#4f86ff",
+  "shots": [
+    { "beats": 2.5, "cam": "over", "hit": 0.8, "say": "In this town,", "fx": ["moon"], "cast": [{ "who": "renn", "x": 1.7, "z": 6, "yaw": 180, "pose": "pockets" }, { "who": "sweeper", "x": -1.9, "z": 6, "yaw": 180 }] },
+    { "beats": 3, "cam": "close", "say": "nobody wakes the baker.", "cast": [{ "who": "baker", "face": "shut", "head": [14, 0, 4] }] },
+    { "beats": 3, "cam": "group", "say": "The sweeper sneezed.", "sfx": ["steps"], "cast": [{ "who": "sweeper", "x": -2, "yaw": 14, "pose": "stand", "then": "shrug", "face": "calm" }, { "who": "renn", "x": 2, "yaw": -14, "pose": "pockets" }] },
+    { "beats": 2.5, "cam": "face", "say": "Oh no.", "gap": 0.45, "sfx": ["riser"], "cast": [{ "who": "renn", "face": "hurt" }] },
+    { "beats": 2.5, "cam": "low", "drop": true, "hit": 1.25, "fx": ["aura", "shock"], "cast": [{ "who": "baker", "pose": "guard", "face": "calm" }] },
+    { "beats": 2, "cam": "down", "hit": 0.6, "fx": ["debris"], "say": "Every time.", "cast": [{ "who": "sweeper", "pose": "lie", "face": "calm" }] },
+    { "beats": 3, "cam": "group", "hit": 1, "say": "The bread was free.", "sfx": ["sparkle"], "cast": [{ "who": "baker", "x": -2, "yaw": 12, "pose": "sip", "face": "shut" }, { "who": "renn", "x": 2, "yaw": -12, "pose": "pockets" }] }
+  ]
+}
